@@ -15,7 +15,7 @@ I enjoy working with **Unreal Engine, Blender, JavaScript, PHP, and Python** and
 - Blueprints
 - Game Systems & Gameplay
 - Level Design
-- 3D Asset Creation
+- Unity
 
 ### 3D & Design
 - Blender
@@ -36,24 +36,17 @@ I enjoy working with **Unreal Engine, Blender, JavaScript, PHP, and Python** and
 - JavaScript
 - PHP
 - SQL
+- C#
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📱 Device Deck
-A mobile shop management system for managing products, inventory, and shop operations.
+## Nexus Gaming Launcher
 
-**Technologies:** PHP, MySQL, HTML, CSS, Bootstrap, JavaScript
+NEXUS is a custom gaming launcher designed to bring your PC games together in one modern, console-inspired interface. Developed with assistance from Claude AI, NEXUS aims to make discovering, organizing, and launching installed games easier.
 
-🔗 [View Project](https://github.com/karankumarO3/device_deck)
-
-### 📚 LibSystem
-A library management system for managing books, users, and library records.
-
-**Technologies:** PHP, MySQL, HTML, CSS, Bootstrap, JavaScript
-
-🔗 [View Project](https://github.com/karankumarO3/libsystem)
+- Project Link : https://github.com/karankumarO3/nexus-gaming-launcher
 
 ---
 
@@ -64,7 +57,7 @@ A library management system for managing books, users, and library records.
 - Game Development
 - 3D Environment Design
 - C++
-- Japanese 🇯🇵
+- Unity
 
 ---
 
