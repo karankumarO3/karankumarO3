@@ -1,10 +1,8 @@
 # Hi, I'm Karan Kumar 👋
 
-### Game Developer | Unreal Engine | 3D Artist | Web Developer
+### Game Developer | Unreal Engine | Blender | Unity
 
-I'm a developer interested in building interactive experiences, games, 3D environments, and web applications.
-
-I enjoy working with **Unreal Engine, Blender, JavaScript, PHP, and Python** and I'm currently focusing on improving my game development and software development skills.
+Aspiring Level Designer and Game Developer with hands-on experience architecting 3D environments in Unreal Engine 5, building 2D and 3D gameplay systems in Unity (C#), and modeling game-ready props in Blender.
 
 ---
 
